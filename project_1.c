@@ -69,9 +69,9 @@ int main()
 
 
     case 3: 
-            a = 0;   
-            b = 1;   
-            c = 0; 
+           int a = 0;   
+           int b = 1;   
+           int c = 0; 
         printf("Fibonacci sequence (first 20 terms):\n");
         for(fibo = 1; fibo <= 20; fibo++) {
             printf("%d ", a);
@@ -127,3 +127,4 @@ int main()
     return 0;
 
 }
+
