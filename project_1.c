@@ -3,8 +3,8 @@
 int main()
 {
    
-      int i=0, j=0, choice=0, a=0,c=0, fibo=0, n=0,yn=0;
-      int b=1;
+      int i=0, j=0, choice=0,fibo=0, n=0,yn=0;
+      
 
         do{
 
@@ -69,6 +69,9 @@ int main()
 
 
     case 3: 
+            a = 0;   
+            b = 1;   
+            c = 0; 
         printf("Fibonacci sequence (first 20 terms):\n");
         for(fibo = 1; fibo <= 20; fibo++) {
             printf("%d ", a);
@@ -122,4 +125,5 @@ int main()
         
     } while(choice != 5); 
     return 0;
+
 }
