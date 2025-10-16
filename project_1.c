@@ -1,39 +1,25 @@
 #include <stdio.h>
+#include <windows.h> 
+
 
 int main()
 {
+    SetConsoleOutputCP(CP_UTF8);
    
       int i=0, j=0, choice=0,fibo=0, n=0,yn=0;
       
 
-        do{
+    do{
 
-     printf("\xC9");
-         for(int i = 0; i < 30; i++)
-             {
-               printf("\xCD");
-              }
-    printf("\xBB\n");
-    
-    printf("\xBA%-30s\xBA\n","        M A I N  M E N U");
-    
-    printf("\xCC");
-          for(int i = 0; i < 30; i++){
-                printf("\xCD");
-             }
-    printf("\xB9\n");
-    
-    printf("\xBA%-30s\xBA\n","1.SHAPE 1");
-    printf("\xBA%-30s\xBA\n","2.SHAPE 2");
-    printf("\xBA%-30s\xBA\n","3.FIBONACCI SEQ.");
-    printf("\xBA%-30s\xBA\n","4.PASCALS TRIANGLE");
-    printf("\xBA%-30s\xBA\n","5.EXIT");
-
-    printf("\xC8");
-        for(int i = 0; i < 30; i++){
-                printf("\xCD");
-             }
-    printf("\xBC\n");
+        printf("╔════════════════════════════╗\n");
+        printf("║          MAIN MENU         ║\n");
+        printf("╠════════════════════════════╣\n");
+        printf("║ 1. SHAPE 1                 ║\n");
+        printf("║ 2. SHAPE 2                 ║\n");
+        printf("║ 3. FIBONACCI SEQUENCE      ║\n");
+        printf("║ 4. PASCAL'S TRIANGLE       ║\n");
+        printf("║ 5. Exit                    ║\n");
+        printf("╚════════════════════════════╝\n");
 
     printf("ENTER CHOICE:");
     scanf("%d",&choice);
@@ -127,4 +113,3 @@ int main()
     return 0;
 
 }
-
